@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files — included in Docker image, not in git
+data/calendar.csv
+data/listings.csv
+data/reviews.csv
+data/image_scores.csv
+data/images/
+data/clip_scores_cached.csv

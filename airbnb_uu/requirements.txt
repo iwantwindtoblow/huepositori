@@ -1,0 +1,27 @@
+# Core data
+pandas>=2.0
+numpy>=1.26
+geopandas>=1.0
+shapely>=2.0
+
+# NLP / sentiment
+nltk>=3.9
+
+# Semantic embedding (amenity matching)
+sentence-transformers>=3.0
+
+# Vision / CLIP
+torch>=2.0
+Pillow>=10.0
+transformers>=4.40
+
+# Image quality metrics (scrape.ipynb)
+opencv-python>=4.8
+requests>=2.31
+
+# Modelling
+scikit-learn>=1.4
+xgboost>=2.0
+
+# Plotting
+matplotlib>=3.8
